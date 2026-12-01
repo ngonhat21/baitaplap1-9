@@ -9,17 +9,17 @@ class LabPage extends StatelessWidget {
   const LabPage({super.key});
 
   @override
-  Widget build(BuildContext context) => const Scaffold(
+  Widget build(BuildContext context) => Scaffold(
     backgroundColor: Color(0xFF00695C),
     body: SafeArea(
       child: Center(
         child: SingleChildScrollView(
-          padding: EdgeInsets.all(24),
+          padding: const EdgeInsets.all(24),
           child: ConstrainedBox(
-            constraints: BoxConstraints(maxWidth: 420),
+            constraints: const BoxConstraints(maxWidth: 420),
             child: Column(
               mainAxisSize: MainAxisSize.min,
-              children: [
+              children: const [
                 CircleAvatar(radius: 52, child: Text('NT', style: TextStyle(fontSize: 32))),
                 SizedBox(height: 16),
                 Text('Ngô Thế Nhật', textAlign: TextAlign.center,
