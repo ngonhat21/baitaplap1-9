@@ -28,7 +28,7 @@ class LabPage extends StatelessWidget {
                     style: TextStyle(color: Colors.white, fontSize: 17)),
                 SizedBox(height: 20),
                 Card(child: ListTile(leading: Icon(Icons.school), title: Text('Lớp 23IT.B149'))),
-                Card(child: ListTile(leading: Icon(Icons.email), title: Text('nhat@example.com'))),
+                Card(child: ListTile(leading: Icon(Icons.email), title: Text('nhatnt.23itb@vku.udn.vn'))),
               ],
             ),
           ),
